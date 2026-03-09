@@ -343,16 +343,6 @@
                     <button type="submit" class="btn-primary">
                         <i class="fas fa-sign-in-alt btn-icon"></i>Masuk
                     </button>
-
-                    <!-- Register Link -->
-                    <div class="link-container">
-                        <p>
-                            Belum punya akun? 
-                            <a href="{{ route('register') }}" class="link">
-                                <i class="fas fa-user-plus mr-1"></i>Daftar di sini
-                            </a>
-                        </p>
-                    </div>
                 </form>
             </div>
         </div>

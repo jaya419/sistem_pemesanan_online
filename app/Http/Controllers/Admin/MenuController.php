@@ -20,7 +20,7 @@ class MenuController extends Controller
             $query->where('is_available', $request->ketersediaan == 'tersedia');
         }
 
-        $menus = $query->paginate(10);
+        $menus = $query->paginate(12);
         $totalMenus = Menu::count();
         $menuTersedia = Menu::where('is_available', true)->count();
         $menuHabis = Menu::where('is_available', false)->count();
@@ -42,7 +42,7 @@ class MenuController extends Controller
             'description' => 'nullable|string',
             'price' => 'required|numeric|min:0',
             'category' => 'required|in:makanan,minuman',
-            'image' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:2048',
+            'image' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:10048',
             'is_available' => 'sometimes|boolean'
         ]);
 
@@ -70,7 +70,7 @@ class MenuController extends Controller
             'description' => 'nullable|string',
             'price' => 'required|numeric|min:0',
             'category' => 'required|in:makanan,minuman',
-            'image' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:2048',
+            'image' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:10048',
             'is_available' => 'sometimes|boolean'
         ]);
 

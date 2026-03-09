@@ -12,13 +12,21 @@ class TrustProxies extends Middleware
      *
      * @var array<int, string>|string|null
      */
-    protected $proxies;
+    // GANTI BAGIAN INI:
+    // protected $proxies = '*'; 
+    
+    // JADI INI (Menggunakan '*' agar percaya semua proxy, termasuk Ngrok):
+    protected $proxies = '*';
 
     /**
      * The headers that should be used to detect proxies.
      *
      * @var int
      */
+    // GANTI BAGIAN INI:
+    // protected $headers = Request::HEADER_X_FORWARDED_ALL;
+    
+    // JADI INI (Agar kompatibel dengan versi Laravel terbaru):
     protected $headers =
         Request::HEADER_X_FORWARDED_FOR |
         Request::HEADER_X_FORWARDED_HOST |

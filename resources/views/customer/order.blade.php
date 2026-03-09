@@ -283,35 +283,35 @@
 </head>
 <body class="min-h-screen">
     <!-- Header Premium -->
-    <header class="blue-gradient text-white shadow-2xl sticky top-0 z-50 relative overflow-hidden">
-        <div class="header-pattern absolute inset-0"></div>
-        <i class="fas fa-mug-hot coffee-bean text-6xl" style="top: -15px; right: -15px;"></i>
-        <i class="fas fa-bread-slice coffee-bean text-5xl" style="bottom: -10px; left: -10px; animation-delay: -10s;"></i>
-        
-        <div class="container mx-auto px-4 py-4 relative z-10">
-            <div class="flex justify-between items-center">
-                <div class="flex items-center space-x-3">
-                    <div class="bg-blue-100 p-2.5 rounded-xl shadow-lg">
-                        <i class="fas fa-coffee text-2xl text-blue-600"></i>
-                    </div>
-                    <div>
-                        <h1 class="main-heading text-xl font-bold tracking-tight text-blue-50">MB Bakery & Coffee</h1>
-                        <p class="text-xs text-blue-100 flex items-center mt-0.5">
-                            <i class="fas fa-map-marker-alt mr-1"></i>
-                            Meja <span class="font-bold ml-1">{{ $tableData->table_number }}</span>
-                        </p>
-                    </div>
+<header class="blue-gradient text-white shadow-2xl sticky top-0 z-50 relative overflow-hidden">
+    <div class="header-pattern absolute inset-0"></div>
+    <i class="fas fa-mug-hot coffee-bean text-6xl" style="top: -15px; right: -15px;"></i>
+    <i class="fas fa-bread-slice coffee-bean text-5xl" style="bottom: -10px; left: -10px; animation-delay: -10s;"></i>
+    
+    <div class="container mx-auto px-4 py-4 relative z-10">
+        <div class="flex justify-between items-center">
+            <a href="{{ route('customer.my-orders') }}" class="flex items-center space-x-3 hover:opacity-80 transition-opacity">
+                <div class="bg-blue-100 p-2.5 rounded-xl shadow-lg">
+                    <i class="fas fa-coffee text-2xl text-blue-600"></i>
                 </div>
-                <div id="cart-summary" class="hidden">
-                    <div class="bg-blue-100 text-blue-900 px-3 py-1.5 rounded-lg font-semibold text-xs shadow-lg flex items-center space-x-2">
-                        <i class="fas fa-shopping-basket"></i>
-                        <span id="cart-count">0</span>
-                        <span>item</span>
-                    </div>
+                <div>
+                    <h1 class="main-heading text-xl font-bold tracking-tight text-blue-50">MB Bakery & Coffee</h1>
+                    <p class="text-xs text-blue-100 flex items-center mt-0.5">
+                        <i class="fas fa-map-marker-alt mr-1"></i>
+                        Meja <span class="font-bold ml-1">{{ $tableData->table_number }}</span>
+                    </p>
+                </div>
+            </a>
+            <div id="cart-summary" class="hidden">
+                <div class="bg-blue-100 text-blue-900 px-3 py-1.5 rounded-lg font-semibold text-xs shadow-lg flex items-center space-x-2">
+                    <i class="fas fa-shopping-basket"></i>
+                    <span id="cart-count">0</span>
+                    <span>item</span>
                 </div>
             </div>
         </div>
-    </header>
+    </div>
+</header>
 
     <!-- Menu Grid -->
     <main class="container mx-auto px-4 py-8 max-w-5xl">        

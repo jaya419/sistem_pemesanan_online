@@ -11,6 +11,7 @@ class Order extends Model
 
     protected $fillable = [
         'table_id',
+        'session_id',
         'customer_name',
         'total_price',
         'status_pesanan',

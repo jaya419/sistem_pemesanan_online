@@ -11,6 +11,7 @@ return new class extends Migration
         Schema::create('orders', function (Blueprint $table) {
             $table->id();
             $table->foreignId('table_id')->constrained()->onDelete('cascade');
+            $table->string('session_id')->nullable();
             $table->string('customer_name')->nullable();
             $table->decimal('total_price', 10, 2);     
             $table->enum('status_bayar', ['belum_bayar','sudah_bayar'])->default('belum_bayar');

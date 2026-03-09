@@ -16,6 +16,13 @@ Route::post('/order/submit', [CustomerController::class, 'submitOrder'])->name('
 Route::get('/order/success/{order}', [CustomerController::class, 'success'])->name('customer.success');
 Route::get('/order/status/{order}', [CustomerController::class, 'checkStatus'])->name('customer.status');
 
+
+// Route untuk melihat pesanan berdasarkan session
+Route::get('/my-orders', [CustomerController::class, 'myOrders'])->name('customer.my-orders');
+// Route untuk menghapus pesanan
+Route::delete('/my-orders/{order}', [CustomerController::class, 'destroy'])
+    ->name('customer.order.delete');
+
 Route::get('/customer/check-active-orders/{table}', [CustomerController::class, 'checkActiveOrders'])->name('customer.check-active-orders');
 Route::get('/customer/table/{table}/status', [CustomerController::class, 'checkTableStatus'])->name('customer.table-status');
 

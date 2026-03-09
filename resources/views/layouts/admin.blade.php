@@ -204,7 +204,7 @@
                                 <span class="block font-semibold text-gray-800 text-xs">{{ Auth::user()->name }}</span>
                                 <span class="block text-xs text-gray-500">Admin</span>
                             </div>
-                            <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-white font-bold text-base shadow-lg ring-2 ring-blue-100">
+                            <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-white font-bold text-base shadow-lg ring-2 ring-blue-100 fas fa-user">
                                 {{ substr(Auth::user()->name, 0, 1) }}
                             </div>
                         </div>
